@@ -1,0 +1,33 @@
+::1 - - [23/Jul/2025:06:04:06 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36"
+::1 - - [23/Jul/2025:06:04:07 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36"
+::1 - - [23/Jul/2025:06:05:31 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36"
+::1 - - [23/Jul/2025:06:05:32 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36"
+::1 - - [23/Jul/2025:06:06:31 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36"
+::1 - - [23/Jul/2025:06:06:31 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36"
+::1 - - [23/Jul/2025:06:19:20 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:06:19:20 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:06:19:22 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:06:19:22 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:07:41:39 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:07:41:39 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:07:41:42 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:07:41:42 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:10:49 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:10:49 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:10:50 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:10:51 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:35:39 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:35:40 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:35:41 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:35:41 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:40:32 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:40:34 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:41:58 +0000] "GET /api/user/get-user-cart-number HTTP/1.1" 404 56 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+::1 - - [23/Jul/2025:08:41:59 +0000] "GET /api/getAllProducts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+GET /api/user/get-user-cart-number 404 56 - 6.210 ms - application/json; charset=utf-8
+GET /api/getAllProducts 304 - - 517.123 ms - -
+GET /api/user/get-user-cart-number 404 56 - 3.393 ms - application/json; charset=utf-8
+GET /api/getAllProducts 304 - - 514.512 ms - -
+GET /api/user/get-user-cart-number 404 56 - 5.610 ms | res-type=application/json; charset=utf-8 | req-type=none
+GET /api/getAllProducts 304 - - 1241.127 ms | res-type=none | req-type=none
+GET /api/getAllProducts 200 70879 - 518.027 ms | res-type=application/json; charset=utf-8 | req-type=application/json
